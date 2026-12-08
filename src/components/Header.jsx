@@ -10,6 +10,7 @@ export default function Header() {
   const links = [
     { name: 'Home', path: '/' },
     { name: 'Services', path: '/services' },
+    { name: 'Hire a Chauffeur', path: '/chauffeur' },
     { name: 'Fleet', path: '/fleet' },
     { name: 'About', path: '/about' },
     { name: 'Contact', path: '/contact' },
@@ -41,7 +42,7 @@ export default function Header() {
             <Link
               key={link.path}
               to={link.path}
-              className={`text-sm font-medium transition-colors ${
+              className={`text-sm font-medium transition-colors ${link.path === '/chauffeur' ? 'text-[#D4AF65] font-bold' : ''} ${
                 loc.pathname === link.path
                   ? 'text-[#D4AF65]'
                   : 'text-gray-300 hover:text-[#D4AF65]'
