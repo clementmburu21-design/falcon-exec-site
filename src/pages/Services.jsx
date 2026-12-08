@@ -39,7 +39,7 @@ export default function Services() {
       'Additional instructions: ' + (f.notes || 'None'),
       '',
       'Please advise on availability, rates and booking terms.'
-    ].join('\\n')
+    ].join('\n')
     window.open('https://wa.me/254768000540?text=' + encodeURIComponent(message), '_blank', 'noopener,noreferrer')
   }
   return <main className="services-page">
