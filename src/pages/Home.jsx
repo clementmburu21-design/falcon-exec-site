@@ -78,6 +78,13 @@ export default function Home() {
       )}</div>
     </section>
 
+    <section className="chauffeur-promo">
+      <div className="page-shell chauffeur-promo-inner">
+        <div className="chauffeur-promo-image"><img src="/fleet/chauffeur.webp" alt="Professional chauffeur service arranged by Falcon" loading="lazy" /></div>
+        <div className="chauffeur-promo-copy"><p className="eyebrow">A DRIVER WHEN YOU NEED ONE</p><h2>Hire a chauffeur.<br /><em>Keep your day moving.</em></h2><p>Need a professional driver for your own car, or a vehicle with a chauffeur? Falcon can help coordinate the right arrangement for your schedule.</p><Link className="button button-gold" to="/chauffeur">EXPLORE CHAUFFEUR SERVICES <span>↗</span></Link></div>
+      </div>
+    </section>
+
     <section className="fleet-section"><div className="page-shell">
       <div className="fleet-heading-row"><Heading eyebrow="THE FLEET" title="A vehicle for every occasion." text="Browse a selection of vehicles we can arrange for executive, family and everyday travel. Ask us about the right option for your journey." />
         <Link className="text-link" to="/quote">REQUEST A QUOTATION <span>↗</span></Link>
