@@ -10,7 +10,6 @@ import Fleet from './pages/Fleet'
 import FleetVehicle from './pages/FleetVehicle'
 import Booking from './pages/Booking'
 import Quote from './pages/Quote'
-import Chauffeur from './pages/Chauffeur'
 
 export default function App() {
   return (
@@ -21,7 +20,6 @@ export default function App() {
           <Route path="/" element={<Home/>} />
           <Route path="/about" element={<About/>} />
           <Route path="/services" element={<Services/>} />
-          <Route path="/chauffeur" element={<Chauffeur/>} />
           <Route path="/fleet" element={<Fleet/>} />
           <Route path="/fleet/:slug" element={<FleetVehicle/>} />
           <Route path="/contact" element={<Contact/>} />
