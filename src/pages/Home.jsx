@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState } from 'react'
 import { Link } from 'react-router-dom'
 
 const whatsapp = 'https://wa.me/254768000540?text=Hello%20Falcon%20Executive%20Logistics%2C%20I%27d%20like%20to%20make%20a%20booking%20enquiry.'
@@ -34,6 +34,13 @@ function Heading({ eyebrow, title, text }) {
 }
 
 export default function Home() {
+  const [activeTrust, setActiveTrust] = useState(0)
+  const trustItems = [
+    { title: 'A quotation built around you', summary: 'We consider your route, dates, vehicle preference and service requirements.', detail: 'Share your pickup point, destination, travel dates, preferred vehicle and whether you need a chauffeur or self-drive arrangement. We use these details to prepare a quotation that reflects the journey you have in mind.' },
+    { title: 'Details agreed before confirmation', summary: 'Vehicle, supplier arrangements, rate and availability are discussed with you.', detail: 'Before a booking is finalised, we discuss the proposed vehicle, applicable rate, availability, inclusions and any relevant booking conditions. This helps you understand the arrangement before you commit.' },
+    { title: 'The right arrangement for the occasion', summary: 'Self-drive, chauffeur, airport, event or coordinated group travel.', detail: 'Whether you are planning an airport transfer, a wedding, a business itinerary, a family journey or a longer upcountry trip, tell us what the occasion requires. We will discuss suitable vehicle and service options.' },
+    { title: 'A direct line to our team', summary: 'Reach Falcon by phone, WhatsApp or email to coordinate your enquiry.', detail: 'You can speak directly with Falcon to ask questions, share itinerary changes and clarify the details of your transport request. We keep communication straightforward from enquiry through booking confirmation.' },
+  ]
   return <div className="home-page">
     <section className="hero-section">
       <div className="hero-image" aria-hidden="true" /><div className="hero-shade" aria-hidden="true" />
@@ -95,11 +102,19 @@ export default function Home() {
           <p>From the first enquiry to the final booking details, we bring the vehicle, schedule and service arrangements together around what your journey requires.</p>
           <Link className="button button-gold" to="/about">DISCOVER THE FALCON APPROACH <span>↗</span></Link>
         </div>
-        <div className="trust-points">
-          <article><span>01</span><div><h3>A quotation built around you</h3><p>We consider your route, dates, vehicle preference and service requirements when preparing your quotation.</p></div></article>
-          <article><span>02</span><div><h3>Details agreed before confirmation</h3><p>Vehicle, supplier arrangements, rate and availability are discussed and confirmed with you before the booking is finalised.</p></div></article>
-          <article><span>03</span><div><h3>The right arrangement for the occasion</h3><p>Tell us whether you need self-drive, a professional chauffeur, airport transfers, event transport or a coordinated group itinerary.</p></div></article>
-          <article><span>04</span><div><h3>A direct line to our team</h3><p>Reach Falcon by phone, WhatsApp or email to discuss requirements, clarify details and coordinate your enquiry.</p></div></article>
+        <div className="trust-interactive">
+          <div className="trust-points" role="tablist" aria-label="The Falcon service standard">
+            {trustItems.map((item, index) => <button type="button" role="tab" aria-selected={activeTrust === index} aria-controls="trust-detail-panel" className={'trust-tab' + (activeTrust === index ? ' is-active' : '')} key={item.title} onClick={() => setActiveTrust(index)}>
+              <span className="trust-tab-number">{String(index + 1).padStart(2, '0')}</span>
+              <span className="trust-tab-copy"><strong>{item.title}</strong><small>{item.summary}</small><em>{activeTrust === index ? 'SELECTED' : 'EXPLORE DETAILS'} <b>↗</b></em></span>
+            </button>)}
+          </div>
+          <div className="trust-detail-panel" id="trust-detail-panel" role="tabpanel">
+            <span className="trust-detail-label">0{activeTrust + 1} / THE FALCON STANDARD</span>
+            <h3>{trustItems[activeTrust].title}</h3>
+            <p>{trustItems[activeTrust].detail}</p>
+            <a href={whatsapp} target="_blank" rel="noopener noreferrer">DISCUSS YOUR REQUIREMENT <span>↗</span></a>
+          </div>
         </div>
       </div>
       <div className="page-shell trust-footnote"><span>FALCON EXECUTIVE LOGISTICS</span><i /> <p>Thoughtful coordination. Clear communication. Mobility made personal.</p></div>
