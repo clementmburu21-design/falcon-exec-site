@@ -360,3 +360,18 @@
 #services .service-card:hover .service-card-actions .service-email{opacity:1}
 @media(max-width:900px){#services .services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#services .service-card{height:220px}}
 @media(max-width:600px){#services{padding-top:58px;padding-bottom:62px}#services .services-grid{grid-template-columns:1fr;gap:12px;margin-top:24px}#services .service-card{height:225px}#services .service-card-content{padding:18px}}
+
+
+/* Trust and credibility section */
+.trust-section{padding:96px 0 102px;background:#111214;border-top:1px solid #302b21;border-bottom:1px solid #302b21}
+.trust-inner{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(45px,8vw,110px);align-items:center}
+.trust-heading .eyebrow{margin:0 0 18px}
+.trust-heading h2{font:500 clamp(39px,5vw,56px)/1.08 'Playfair Display',serif;letter-spacing:-.03em;margin:0;color:#f5f2eb}
+.trust-heading h2 em{color:#d0ae70;font-weight:500}
+.trust-heading>p:not(.eyebrow){max-width:390px;color:#aaa8a2;font-size:12px;line-height:1.95;margin:19px 0 25px}
+.trust-points{border-top:1px solid #39342a}
+.trust-points article{display:grid;grid-template-columns:38px 1fr;gap:17px;padding:20px 0;border-bottom:1px solid #39342a}
+.trust-points article>span{color:#c7a461;font-size:10px;letter-spacing:.14em;padding-top:4px}
+.trust-points h3{font:500 20px/1.25 'Playfair Display',serif;color:#f2eee6;margin:0 0 6px}
+.trust-points p{color:#aaa8a2;font-size:11px;line-height:1.8;margin:0;max-width:560px}
+@media(max-width:760px){.trust-section{padding:70px 0 75px}.trust-inner{grid-template-columns:1fr;gap:34px}.trust-heading>p:not(.eyebrow){max-width:540px}.trust-points article{padding:17px 0}}
