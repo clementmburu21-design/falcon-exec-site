@@ -90,18 +90,19 @@ export default function Home() {
     <section className="trust-section">
       <div className="page-shell trust-inner">
         <div className="trust-heading">
-          <p className="eyebrow">THE FALCON COMMITMENT</p>
-          <h2>Confidence at<br /><em>every step.</em></h2>
-          <p>Good transport starts long before the journey. We focus on clear arrangements, responsive communication and service details agreed with you in advance.</p>
-          <Link className="button button-gold" to="/about">GET TO KNOW FALCON <span>↗</span></Link>
+          <p className="eyebrow">THE FALCON STANDARD</p>
+          <h2>Transport,<br /><em>thoughtfully arranged.</em></h2>
+          <p>From the first enquiry to the final booking details, we bring the vehicle, schedule and service arrangements together around what your journey requires.</p>
+          <Link className="button button-gold" to="/about">DISCOVER THE FALCON APPROACH <span>↗</span></Link>
         </div>
         <div className="trust-points">
-          <article><span>01</span><div><h3>Clear quotations</h3><p>Receive a quotation based on your route, dates, vehicle preference and service requirements before confirming an arrangement.</p></div></article>
-          <article><span>02</span><div><h3>Availability confirmed first</h3><p>We confirm the proposed vehicle, supplier arrangements, rate and availability with you before a booking is finalised.</p></div></article>
-          <article><span>03</span><div><h3>Arrangements that fit your journey</h3><p>Discuss self-drive or chauffeur-driven options, passenger needs, event schedules and other journey details with our team.</p></div></article>
-          <article><span>04</span><div><h3>Direct communication</h3><p>Speak with Falcon by phone, WhatsApp or email to clarify your requirements and keep the booking process straightforward.</p></div></article>
+          <article><span>01</span><div><h3>A quotation built around you</h3><p>We consider your route, dates, vehicle preference and service requirements when preparing your quotation.</p></div></article>
+          <article><span>02</span><div><h3>Details agreed before confirmation</h3><p>Vehicle, supplier arrangements, rate and availability are discussed and confirmed with you before the booking is finalised.</p></div></article>
+          <article><span>03</span><div><h3>The right arrangement for the occasion</h3><p>Tell us whether you need self-drive, a professional chauffeur, airport transfers, event transport or a coordinated group itinerary.</p></div></article>
+          <article><span>04</span><div><h3>A direct line to our team</h3><p>Reach Falcon by phone, WhatsApp or email to discuss requirements, clarify details and coordinate your enquiry.</p></div></article>
         </div>
       </div>
+      <div className="page-shell trust-footnote"><span>FALCON EXECUTIVE LOGISTICS</span><i /> <p>Thoughtful coordination. Clear communication. Mobility made personal.</p></div>
     </section>
 
     <section className="experience-section">
