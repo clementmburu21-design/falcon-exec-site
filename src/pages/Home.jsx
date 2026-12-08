@@ -86,6 +86,24 @@ export default function Home() {
       <p className="fleet-disclaimer">Photographs show example vehicles arranged through Falcon Executive Logistics. Exact vehicle, supplier, rate and availability are confirmed individually before booking.</p>
     </div></section>
 
+
+    <section className="trust-section">
+      <div className="page-shell trust-inner">
+        <div className="trust-heading">
+          <p className="eyebrow">THE FALCON COMMITMENT</p>
+          <h2>Confidence at<br /><em>every step.</em></h2>
+          <p>Good transport starts long before the journey. We focus on clear arrangements, responsive communication and service details agreed with you in advance.</p>
+          <Link className="button button-gold" to="/about">GET TO KNOW FALCON <span>↗</span></Link>
+        </div>
+        <div className="trust-points">
+          <article><span>01</span><div><h3>Clear quotations</h3><p>Receive a quotation based on your route, dates, vehicle preference and service requirements before confirming an arrangement.</p></div></article>
+          <article><span>02</span><div><h3>Availability confirmed first</h3><p>We confirm the proposed vehicle, supplier arrangements, rate and availability with you before a booking is finalised.</p></div></article>
+          <article><span>03</span><div><h3>Arrangements that fit your journey</h3><p>Discuss self-drive or chauffeur-driven options, passenger needs, event schedules and other journey details with our team.</p></div></article>
+          <article><span>04</span><div><h3>Direct communication</h3><p>Speak with Falcon by phone, WhatsApp or email to clarify your requirements and keep the booking process straightforward.</p></div></article>
+        </div>
+      </div>
+    </section>
+
     <section className="experience-section">
       <div className="experience-photo" role="img" aria-label="Premium vehicle interior prepared for an executive journey" />
       <div className="experience-copy"><p className="eyebrow">MORE THAN A RIDE</p><h2>Professionalism in every detail.</h2>
